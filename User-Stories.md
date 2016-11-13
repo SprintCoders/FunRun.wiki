@@ -2,7 +2,7 @@
 
 ### The following functionality are **required** to be implemented:
 
-- [ ] Running Page **tap item**
+- [ ] Running Page **(tap item)**
     - [ ] Start page:
         - [ ] A user's location pin icon on a map view
         - [ ] Buttons to start running and cancel
@@ -15,23 +15,23 @@
         - [ ] Attach comments
         - [ ] Buttons to save, delete
 
-- [ ] Goal/Schedule Page **tap item**
+- [ ] Goal/Schedule Page **(tap item)**
     - [ ] A paging view showing all of your goals
     - [ ] Remind the user if he hasn't run for a long time (push notification of a sentence).
 
-- [ ] List of activity page **tap item**
+- [ ] List of activity page **(tap item)**
     - [ ] Filter by distance, place, duration, label
     - [ ] Each running activity should include: map of route, distance, duration
     - [ ] Include general information: name, image, background image, recent running activities
 
-- [ ] Click on a cell, show up a detailed page of that activity:
+- [ ] Click on a cell from List of activity page, show up a detailed page of that activity:
     - [ ] Some histograms of speed/elevation/pace according to time intervals/mile
     - [ ] Weather at that time
     - [ ] The running route on map reflects speed change by using different colors for different speed levels.
     - [ ] Show the comment of that activity, can edit the comment
     - [ ] labeling, deleting that activity
 
-- [ ] Statistics Page **tap item**
+- [ ] Statistics Page **(tap item)**
     - [ ] Life statistics (accumulated data: total distance, total running hours, total climbs, etc.)
     - [ ] Have a Github-style heat-map image, color changes based on distance.
     - [ ] A scroll view showing some histograms about distances, durations.
