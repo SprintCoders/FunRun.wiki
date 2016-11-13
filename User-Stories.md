@@ -36,6 +36,7 @@
     - [ ] labeling, deleting that activity
 
 - [ ] Goal/Schedule Page **(tap item)**
+    - [ ] Button to create a new goal (target distance for a specific period, run a race by a specific day)
     - [ ] A paging view showing all of your goals
     - [ ] Remind the user if he hasn't run for a long time (push notification of a sentence).
 
