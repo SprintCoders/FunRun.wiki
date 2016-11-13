@@ -2,6 +2,14 @@
 
 ### The following functionality are **required** to be implemented:
 
+- [ ] Statistics Page **(tap item)**
+    - [ ] Life statistics (accumulated data: total distance, total running hours, total climbs, etc.)
+    - [ ] Have a Github-style heat-map image, color changes based on distance.
+    - [ ] A scroll view showing some histograms about distances, durations.
+        - [ ] Switch among group levels: week, month, year.
+    - [ ] A scroll view showing the best record of distance, duration, calories, activities (PR).
+        - [ ] Switch between overall activities and only race activities.
+
 - [ ] Running Page **(tap item)**
     - [ ] Start page:
         - [ ] A user's location pin icon on a map view
@@ -15,10 +23,6 @@
         - [ ] Attach comments
         - [ ] Buttons to save, delete
 
-- [ ] Goal/Schedule Page **(tap item)**
-    - [ ] A paging view showing all of your goals
-    - [ ] Remind the user if he hasn't run for a long time (push notification of a sentence).
-
 - [ ] List of activity page **(tap item)**
     - [ ] Filter by distance, place, duration, label
     - [ ] Each running activity should include: map of route, distance, duration
@@ -31,14 +35,9 @@
     - [ ] Show the comment of that activity, can edit the comment
     - [ ] labeling, deleting that activity
 
-- [ ] Statistics Page **(tap item)**
-    - [ ] Life statistics (accumulated data: total distance, total running hours, total climbs, etc.)
-    - [ ] Have a Github-style heat-map image, color changes based on distance.
-    - [ ] A scroll view showing some histograms about distances, durations.
-        - [ ] Switch among group levels: week, month, year.
-    - [ ] A scroll view showing the best record of distance, duration, calories, activities (PR).
-        - [ ] Switch between overall activities and only race activities.
-
+- [ ] Goal/Schedule Page **(tap item)**
+    - [ ] A paging view showing all of your goals
+    - [ ] Remind the user if he hasn't run for a long time (push notification of a sentence).
 
 ### The following are **optional** features that may not be implemented if time is limited:
 
