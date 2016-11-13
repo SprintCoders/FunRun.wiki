@@ -26,7 +26,6 @@
 - [ ] List of activity page **(tap item)**
     - [ ] Filter by distance, place, duration, label
     - [ ] Each running activity should include: map of route, distance, duration
-    - [ ] Include general information: name, image, background image, recent running activities
 
 - [ ] Click on a cell from List of activity page, show up a detailed page of that activity:
     - [ ] Some histograms of speed/elevation/pace according to time intervals/mile
