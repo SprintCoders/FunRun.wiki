@@ -2,7 +2,7 @@
 
 ### The following functionality are **required** to be implemented:
 
-- [ ] Statistics Page **(tap item)**
+- [ ] Statistics Page **(tap item, default page)**
     - [ ] Life statistics (accumulated data: total distance, total running hours, total climbs, etc.)
     - [ ] Have a Github-style heat-map image, color changes based on distance.
     - [ ] A scroll view showing some histograms about distances, durations.
