@@ -1,15 +1,15 @@
 ```javascript
-User = {
+UserProfile = { // assume UserProfile extends PFUser
 	_id: { type: String, required: true, unique: true },
+	PFUser_name: { type: String, required: true, unique: true },
 	first_name: { type: String, required: true },
 	last_name: { type: String, required: true },
-	gender: { type: Number, required: true },
+	gender: { type: Number, required: false },
 	dob: {
 		year: Number,
 		mongth: Number,
 		day: Number
 	},
-	email: { type: String, required: true },
 	profile_img_url: String,
 	slogan: String,
 	weight: Number
@@ -18,61 +18,46 @@ User = {
 Activity = {
 	_id: { type: String, required: true, unique: true },
 	user_id: { type: String, required: true },
-	ongoing: Boolean,
-	current_distance: Number,
-	current_duration: Number,
-	start_time: { type: Date, required: true },
-	start_location: {
-		x: String,
-		y: String,
-		city: String,
-		state: String,
-		zip: Number
-	},
-	tracking: [
+	status: enum {RUNNING, PAUSE, FINISHED}
+	distance: Number,
+	duration: Number,	
+	trk: [
 		{
 			time: Date,
-			x: String,
-			y: String
+			lon: Double,
+			lat: Double,
+			ele: Double
 		}
 	],
-	end_location: {
-		x: String,
-		y: String,
-		city: String,
-		state: String,
-		zip: Number
-	},
 	rating: Number,
-	poster_id: { type: String, required: false },
-	summary_image_url: String
+	comment: String
+	//summary_image_url: String
 }
 
-Poster = {
+Goal = {
 	_id: { type: String, required: true, unique: true },
-	user_id: { type: String, required: true },
-	activity_id: { type: String, required: true },
-	text: String,
-	photo_links: [ String ],
-	post_time: { type: Date, required: true }
+	UserProfile_id: { type: String, required: true},
+	goal_type: { type: String, enum ["RACE", "LOSE_WEIGHT", "EXERCISE"]},
+	race_type: {
+		"half_marathon": 12,
+		"full_marathon": 24,
+		"5k": 3,
+		"not_race": 0
+	}
+	target_type: { type: String, enum ["distance", "duration", "weight_lose", "activity_number"] },
+	target: Number,
+	start_date: Date,
+	end_date: Date,
+	completion: Boolean 
 }
 
-Log = {
+Schedule = {
 	_id: { type: String, required: true, unique: true },
-	user_id: { type: String, required: true, unique: true },
-	days: [
-		{
-			activity_time: Date,
-			activity_city: {
-				city: String,
-				state: String,
-				zip: Number
-			},
-			activity_distance: Number,
-			activity_duration: Number,
-			rating: Number
-		}
-	],
-	heatmap_img_url: String
+	setup_time: Date,
+	target_time: Date,
+	target_distance: Number,
+	target_duration: Number,
+	repeating: { type: String, enum ["Every_n_day", "Every_week"]}
 }
+
 ```
