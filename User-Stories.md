@@ -2,31 +2,48 @@
 
 ### The following functionality are **required** to be implemented:
 
-- [ ] Running Page
+- [ ] Running Page **tap item**
     - [ ] Start page:
         - [ ] A user's location pin icon on a map view
         - [ ] Buttons to start running and cancel
+        - [ ] Options to be a race or just free exercise
     - [ ] Running page:
         - [ ] Dash board showing distance, speed, time.
-        - [ ] Take photos/video clips, save to library.
         - [ ] A button to finish this running
     - [ ] Review page:
-        - [ ] The running route on map refelcts speed change by using different colors for different speed levels.
-        - [ ] Attach comments, select photos/videos
-        - [ ] Buttons to share, save, delete
-        
-- [ ] Statistics Page
-    - [ ] A Github-style activity history brick wall.
-    - [ ] Some histograms about distances, durations.
-    - [ ] A scroll view showing the best record fo distance, duration, calories, activities.
-    
-- [ ] Me page
-    - [ ] Health profile (weight, height, fat rate, etc.)
+        - [ ] The running route on map reflects speed change by using different colors for different speed levels.
+        - [ ] Attach comments
+        - [ ] Buttons to save, delete
+
+- [ ] Goal/Schedule Page **tap item**
+    - [ ] A paging view showing all of your goals
     - [ ] Remind the user if he hasn't run for a long time (push notification of a sentence).
+
+- [ ] List of activity page **tap item**
+    - [ ] Filter by distance, place, duration, label
+    - [ ] Each running activity should include: map of route, distance, duration
     - [ ] Include general information: name, image, background image, recent running activities
-    - [ ] Have a Github-style activity history brick wall visualization, color changes based on distance
+
+- [ ] Click on a cell, show up a detailed page of that activity:
+    - [ ] Some histograms of speed/elevation/pace according to time intervals/mile
+    - [ ] Weather at that time
+    - [ ] The running route on map reflects speed change by using different colors for different speed levels.
+    - [ ] Show the comment of that activity, can edit the comment
+    - [ ] labeling, deleting that activity
+
+- [ ] Statistics Page **tap item**
+    - [ ] Life statistics (accumulated data: total distance, total running hours, total climbs, etc.)
+    - [ ] Have a Github-style heat-map image, color changes based on distance.
+    - [ ] A scroll view showing some histograms about distances, durations.
+        - [ ] Switch among group levels: week, month, year.
+    - [ ] A scroll view showing the best record of distance, duration, calories, activities (PR).
+        - [ ] Switch between overall activities and only race activities.
+
 
 ### The following are **optional** features that may not be implemented if time is limited:
+
+- [ ] Goal/Schedule Page
+    - [ ] Set up running plan in calendar and link to Google Calendar
 
 - [ ] Home Page
     - [ ] A home time line that list your friends' posts and live statuses if someone is currently running.
@@ -34,6 +51,10 @@
     - [ ] Switch between friends' posts list and my own post list.
     - [ ] Select on a post to see its details (photo, GIF).
     - [ ] Make comments, like, repost a friend's post.
+
+- [ ] Running Page
+        - [ ] Take photos/video clips, save to library in the middle of running.
+        - [ ] select photos/videos on review page
 
 - [ ] Activity (Details) Page
     - [ ] Display the content of an activity (sentences, images, map, GIF)
